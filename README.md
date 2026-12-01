@@ -4,7 +4,7 @@
 
 [English README](README.en.md) · [下载最新版](https://github.com/boaleiyt/redlink/releases/latest) · [问题反馈](https://github.com/boaleiyt/redlink/issues)
 
-[![Version](https://img.shields.io/badge/version-1.5.1-blue)](manifest.json)
+[![Version](https://img.shields.io/badge/version-1.5.2-blue)](manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Obsidian](https://img.shields.io/badge/Obsidian-%3E%3D1.4.0-7c3aed)](https://obsidian.md)
 
@@ -14,7 +14,7 @@
 |---|---|
 | 是什么 | Obsidian 插件，把小红书内容转成本地 Markdown |
 | 运行环境 | Obsidian 桌面端（Windows / macOS / Linux），需 Obsidian ≥ 1.4.0 |
-| 当前版本 | 1.5.1 |
+| 当前版本 | 1.5.2 |
 | 许可与费用 | MIT，完全免费；无额度、无付费墙、无功能限制 |
 | 数据流向 | 直连小红书官方接口；笔记与媒体只写入本地库，不上传服务器；Cookie 存本地 `data.json` |
 | 登录方式 | 插件内扫码登录，无需账号密码 |
@@ -53,7 +53,7 @@ RedLink 把小红书的内容**完整搬到本地 Obsidian**：正文、图片�
 | **收藏** | 同步你的小红书收藏夹 |
 | **点赞** | 同步你点过赞的笔记 |
 | **个人帖子** | 同步自己发布的作品 |
-| **专辑** | 按收藏专辑分别同步（可选） |
+| **专辑** | 按收藏专辑分别存到子目录（开关开启后**仅对新增收藏生效**，历史笔记不迁移） |
 
 ### 关键词搜索同步
 
@@ -213,16 +213,16 @@ RedLink 是**纯静态插件**（三个文件、零依赖），任何能托管�
 
 **① 国内推荐 —— jsDelivr CDN**（点击即下载）
 
-- [manifest.json](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/manifest.json)
-- [main.js](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/main.js)
-- [styles.css](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/styles.css)
+- [manifest.json](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/manifest.json)
+- [main.js](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/main.js)
+- [styles.css](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/styles.css)
 
 **② 国内备选 —— GitHub 加速前缀**（三选一，把原链接接在前缀后）
 
 ```
-https://ghproxy.net/https://github.com/boaleiyt/redlink/releases/download/1.5.1/main.js
-https://ghfast.top/https://github.com/boaleiyt/redlink/releases/download/1.5.1/main.js
-https://gh-proxy.com/https://github.com/boaleiyt/redlink/releases/download/1.5.1/main.js
+https://ghproxy.net/https://github.com/boaleiyt/redlink/releases/download/1.5.2/main.js
+https://ghfast.top/https://github.com/boaleiyt/redlink/releases/download/1.5.2/main.js
+https://gh-proxy.com/https://github.com/boaleiyt/redlink/releases/download/1.5.2/main.js
 ```
 
 （`manifest.json`、`styles.css` 同理，把最后的文件名换掉即可）
@@ -322,6 +322,7 @@ A：需要你自己的 OpenAI 兼容接口。填入 Base URL、API Key、模型�
 - Cookie 与 API Key 存在库目录下的 `data.json`
 - ⚠️ **请不要把 `data.json` 提交到公开仓库**（仓库已内置 `.gitignore` 排除）
 - 请求直连小红书官方接口，无中转
+- **调试日志已脱敏**：`~/redlink-YYYY-MM-DD.log` 中的 Cookie、`x-s-common`、`x-s`、`user_id` 一律打码为 `***`，因此该日志可以安全地贴到 Issue 求助
 
 ---
 

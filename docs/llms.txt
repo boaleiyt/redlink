@@ -4,7 +4,7 @@
 
 Key facts:
 - Type: Obsidian desktop plugin (isDesktopOnly), Obsidian >= 1.4.0, Windows / macOS / Linux
-- Current version: 1.5.1
+- Current version: 1.5.2
 - License: MIT. Free with no quotas, paywall or feature locks
 - Data flow: calls Xiaohongshu's official API directly; notes and media are written only to the local vault; cookie stored locally in data.json; no third-party relay
 - Login: QR code inside the plugin, no account password
@@ -22,9 +22,9 @@ Key facts:
 
 - [GitHub repository](https://github.com/boaleiyt/redlink)
 - [Latest release](https://github.com/boaleiyt/redlink/releases/latest)
-- [manifest.json](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/manifest.json)
-- [main.js](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/main.js)
-- [styles.css](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/styles.css)
+- [manifest.json](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/manifest.json)
+- [main.js](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/main.js)
+- [styles.css](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/styles.css)
 
 ## What it does
 

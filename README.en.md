@@ -4,7 +4,7 @@
 
 [中文说明](README.md) · [Download](https://github.com/boaleiyt/redlink/releases/latest) · [Issues](https://github.com/boaleiyt/redlink/issues)
 
-[![Version](https://img.shields.io/badge/version-1.5.1-blue)](manifest.json)
+[![Version](https://img.shields.io/badge/version-1.5.2-blue)](manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Obsidian](https://img.shields.io/badge/Obsidian-%3E%3D1.4.0-7c3aed)](https://obsidian.md)
 
@@ -14,7 +14,7 @@
 |---|---|
 | What it is | An Obsidian plugin that converts Xiaohongshu content into local Markdown |
 | Runs on | Obsidian desktop (Windows / macOS / Linux), Obsidian ≥ 1.4.0 |
-| Current version | 1.5.1 |
+| Current version | 1.5.2 |
 | License & cost | MIT. Free, with no quotas, paywalls, or feature locks |
 | Data flow | Talks directly to Xiaohongshu's official API; notes and media are written to your local vault only |
 | Login | QR-code login inside the plugin — no username or password required |
@@ -122,9 +122,9 @@ RedLink is a static plugin: three files, no dependencies.
 
 Download these three files:
 
-- [manifest.json](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/manifest.json)
-- [main.js](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/main.js)
-- [styles.css](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.1/styles.css)
+- [manifest.json](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/manifest.json)
+- [main.js](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/main.js)
+- [styles.css](https://cdn.jsdelivr.net/gh/boaleiyt/redlink@1.5.2/styles.css)
 
 Put them in `<your vault>/.obsidian/plugins/redlink/` (the folder name must be `redlink`), restart Obsidian, then enable **RedLink** under Settings → Community plugins.
 
@@ -194,6 +194,7 @@ The plugin thinks it has reached the end. Use **Clear cache** in settings and sy
 - Cookie and API key live in `data.json` inside your vault
 - Do not commit `data.json` to a public repository (a `.gitignore` rule is included)
 - Requests go directly to Xiaohongshu's official API, with no intermediary
+- **Debug logs are redacted**: cookies, `x-s-common`, `x-s` and `user_id` in `~/redlink-YYYY-MM-DD.log` are masked as `***`, so the log is safe to attach to an Issue
 
 ## Credits
 
